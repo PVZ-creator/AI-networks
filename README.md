@@ -36,7 +36,7 @@ write.table(igraph::as_edgelist(g), "N40_y2.4.edgelist",
             row.names = FALSE, col.names = FALSE)
 ```
 
-The example uses `n = 40`, `gamma = 2.4`, and `k_min = 3`. It has no fixed seed and writes the same filename as the preserved simulation network; use the preserved file for reproducing the figures.
+The example uses `n = 40`, `gamma = 2.4`, and `k_min = 2`. It has no fixed seed and writes the same filename as the preserved simulation network; use the preserved file for reproducing the figures.
 
 ## Run
 1. Open a Python notebook in Google Colab or Jupyter.
