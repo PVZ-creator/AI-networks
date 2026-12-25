@@ -18,7 +18,7 @@
 
 The Python notebooks use NumPy, SciPy, NetworkX, and Matplotlib.
 
-- `laser_ode` (Model 1) and `social_network_ode` (Model 2) calculate the time derivatives of the complex field and the marker states. In Model 2, the neighbor field uses the fixed target values `sigma0`, while the local multiplier `sigma` evolves in time.
+- `laser_ode` (Model 1) and `social_network_ode` (Model 2) calculate the time derivatives of the complex field and the marker states. The fixed target values ​​are equal to `sigma0`, while the local multiplier `sigma` varies over time.
 - `solve_fields` and `solve_social_fields` combine the real and imaginary field components with the marker states into `3N` real variables. They integrate from `0` to `T` with `scipy.integrate.solve_ivp`, using adaptive `BDF`, `rtol=1e-6`, and `atol=1e-9`, and return time, complex fields, amplitudes, intensities, and marker states. Integration ends at the specified time; no stationarity-based stopping rule is used.
 - `mean_curves` and `mean_social_curves` return degree-weighted averages of the intensities and marker states, shown as black dashed curves.
 
